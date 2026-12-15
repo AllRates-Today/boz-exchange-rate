@@ -32,16 +32,16 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-11 by Bank of Zambia — 6 rates. Updated 2026-12-11.</summary>
+<summary>Table as text: published 2026-12-14 by Bank of Zambia — 6 rates. Updated 2026-12-15.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| CNY | ZMW | buy | 3.2103 |
-| CNY | ZMW | middle | 3.2141 |
-| CNY | ZMW | sell | 3.2179 |
-| USD | ZMW | buy | 21.5479 |
-| USD | ZMW | middle | 21.5729 |
-| USD | ZMW | sell | 21.5979 |
+| CNY | ZMW | buy | 3.2308 |
+| CNY | ZMW | middle | 3.2345 |
+| CNY | ZMW | sell | 3.2383 |
+| USD | ZMW | buy | 21.6482 |
+| USD | ZMW | middle | 21.6732 |
+| USD | ZMW | sell | 21.6982 |
 
 </details>
 
