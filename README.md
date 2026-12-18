@@ -39,9 +39,9 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | CNY | ZMW | buy | 3.2751 |
 | CNY | ZMW | middle | 3.2793 |
 | CNY | ZMW | sell | 3.2835 |
-| USD | ZMW | buy | 22.0165 |
-| USD | ZMW | middle | 22.0415 |
-| USD | ZMW | sell | 22.0665 |
+| USD | ZMW | buy | 22.0536 |
+| USD | ZMW | middle | 22.0786 |
+| USD | ZMW | sell | 22.1036 |
 
 </details>
 
