@@ -39,9 +39,9 @@ The image is rendered live, so it follows the central bank's publications on npm
 | CNY | ZMW | buy | 3.3735 |
 | CNY | ZMW | middle | 3.3773 |
 | CNY | ZMW | sell | 3.3811 |
-| USD | ZMW | buy | 22.4536 |
-| USD | ZMW | middle | 22.4786 |
-| USD | ZMW | sell | 22.5036 |
+| USD | ZMW | buy | 22.4196 |
+| USD | ZMW | middle | 22.4446 |
+| USD | ZMW | sell | 22.4696 |
 
 </details>
 
